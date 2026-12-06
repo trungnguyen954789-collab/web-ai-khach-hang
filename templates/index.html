@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>AI PHÂN TÍCH KHÁCH HÀNG </title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+        <body>
+            <div class="card">
+
+                <h1>Ai Phân Tích Khách  Hàng </h1>
+
+                <p>Nhập thông số nguy cơ khác hàng rời bỏ sản  phẩm c ủa bạn</p>
+
+            
+
+                <form method="POST">
+
+                    <input name="so_lan_mua" type="number" placeholder="Nhập số lượng mua của  khác hàng"  required>
+
+                    <input name="Tong_chi_tieu" type="number" placeholder="Tổng chi tiêu" required>
+
+                    <input name="So_ngay_chua_quay_lai" type="number" placeholder="Nhập số  ngày kahcs hàng chưa quay lại"  required>
+
+                    <button type="submit" class="nut_phan_tich">Phân tích ngay </button>
+
+                </form>
+
+                <div class="ket_qua">
+
+                    <h3>Kết quả dự đoán </h3>
+
+                    <p>{{ket_qua}}</p>
+                </div>
+            </div>
+        </body>
+    </html>
+        
+        
+
+
